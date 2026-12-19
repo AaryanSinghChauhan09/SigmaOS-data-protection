@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-protection-maintenance
-description: Maintain SigmaOS-data-protection (system): data protection model.
+description: "Maintain SigmaOS-data-protection (system): data protection model."
 ---
 
 # SigmaOS-data-protection Maintenance & Parity Skill
