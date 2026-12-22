@@ -4,7 +4,7 @@ data protection model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-protection`
 - **Maturity:** Implemented
 - **Language:** rust
 
